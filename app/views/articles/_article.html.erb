@@ -1,12 +1,14 @@
 <div id="<%= dom_id article %>">
   <div>
-    <strong>Title:</strong>
-    <%= article.title %>
+    <h2><%= article.title %></h2>
   </div>
 
   <div>
-    <strong>Description:</strong>
-    <%= article.description %>
+    <p><%= article.description %></p>
+  </div>
+
+  <div>
+    <small><%= article.created_at.strftime("%B %d, %Y") %></small>
   </div>
 
 </div>
