@@ -1,0 +1,2 @@
+class OccuiReflect < ApplicationRecord
+end
