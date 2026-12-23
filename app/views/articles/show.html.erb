@@ -1,6 +1,8 @@
 <p style="color: green"><%= notice %></p>
 
-<%= render @article %>
+<h1><%= @article.title %></h1>
+<small><%= @article.description %></small>
+<p><%= @article.body %></p>
 
 <div>
   <%= link_to "Edit this article", edit_article_path(@article) %> |
