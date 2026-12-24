@@ -13,12 +13,17 @@
 
   <div>
     <%= form.label :title, style: "display: block" %>
-    <%= form.text_field :title %>
+    <%= form.text_field :title, style: "display: block; width: 100%" %>
   </div>
 
   <div>
     <%= form.label :description, style: "display: block" %>
-    <%= form.textarea :description %>
+    <%= form.text_field :description, style: "display: block; width: 100%" %>
+  </div>
+
+  <div>
+    <%= form.label :body, style: "display: block" %>
+    <%= form.textarea :body, style: "display: block; resize: none; min-height: 350px" %>
   </div>
 
   <div>
