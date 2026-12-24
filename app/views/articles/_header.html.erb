@@ -1,4 +1,9 @@
-<div class="page-header">
+<header class="page-header">
   <h1><a href="<%= articles_path %>">Occui_Reflects</a></h1>
-  <%= link_to "New article", new_article_path %>
-</div>
+  <nav>
+    <% if current_user %>
+      <%= link_to "New article", new_article_path %>
+      <%= button_to "Sign out", destroy_user_session_path, method: "delete" %>
+    <% end %>
+  </nav>
+</header>
