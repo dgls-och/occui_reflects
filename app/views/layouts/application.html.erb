@@ -26,7 +26,17 @@
 
   <body>
     <%= render "articles/header" %>
+
+    <% flash.each do |type, message| %>
+      <% next unless message.is_a?(String) %>
+
+      <div role="<%= type.to_s == "alert" ? "alert" : "notice" %>">
+        <%= message %>
+      </div>
+    <% end %>
+
     <%= yield %>
+
     <%= render "articles/footer" %>
   </body>
 </html>
