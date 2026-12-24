@@ -1,17 +1,37 @@
 .page-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .page-footer {
-    margin-top: 20px;
-    padding: 16px;
-    border-top: 1px solid #ccc;
+  margin-top: 20px;
+  padding: 16px;
+  border-top: 1px solid #ccc;
 }
 
 .article {
-    border: 1px solid #ccc;
-    padding: 16px;
-    margin-bottom: 10px;
+  border: 1px solid #ccc;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+}
+
+input {
+  display: block; 
+  width: 100%;
+}
+
+[type="submit"] {
+  width: 50%;
+  margin: auto;
+}
+
+textarea {
+  display: block; 
+  resize: none; 
+  min-height: 350px;
 }
