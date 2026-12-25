@@ -3,7 +3,11 @@
   <nav>
     <% if current_user %>
       <%= link_to "New article", new_article_path %>
-      <%= button_to "Sign out", destroy_user_session_path, method: "delete" %>
+      <%= button_to "Sign out", destroy_user_session_path, method: :delete %>
     <% end %>
-  </nav>
+    
+    <% unless current_user %>
+      <%= button_to "Log in", new_user_session_path, method: :get %>
+    <% end %>  
+   </nav>
 </header>
