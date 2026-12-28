@@ -1,5 +1,3 @@
 class Article < ApplicationRecord
-  validates :title, presence: true
-  validates :description, presence: true
-  validates :body, presence: true
+  validates :title, :description, :body, presence: true
 end
