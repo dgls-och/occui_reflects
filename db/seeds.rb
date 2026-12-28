@@ -171,10 +171,5 @@ articles = [
 ]
 
 articles.each do |article|
-  record = Article.find_or_initialize_by(title: article[:title])
-
-  record.description = article[:description]
-  record.body = article[:body]
-
-  record.save!
+  Article.find_or_create_by!(article)
 end
