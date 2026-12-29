@@ -1,6 +1,6 @@
 <div id="<%= dom_id article %>">
   <div>
-    <h2><%= article.title %></h2>
+    <h2><a href="<%= article_path article %>"><%= article.title %></a></h2>
   </div>
 
   <div>
@@ -8,7 +8,11 @@
   </div>
 
   <div>
-    <small><%= article.created_at.strftime("%B %d, %Y") %></small>
+    <small>
+      Author: <a href="mailto: <%= User.find_by(id: article[:user_id]).email %>">
+        <%= User.find_by(id: article[:user_id]).email %>
+      </a> | <%= article.created_at.strftime("%B %d, %Y") %>
+    </small>
   </div>
 
 </div>

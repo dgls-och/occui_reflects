@@ -4,9 +4,6 @@
   <% @articles.each do |article| %>
     <article class="article" id="<%= dom_id article %>">
       <%= render article %>
-      <p>
-        <%= link_to "Show this article", article %>
-      </p>
     </article>
   <% end %>
 </div>
