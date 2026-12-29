@@ -3,6 +3,7 @@ articles = [
   {
     title: "Getting Started with Ruby on Rails",
     description: "A beginner-friendly guide to building web applications using Ruby on Rails.",
+    user_id: 1,
     body: <<~BODY
       Ruby on Rails is a powerful web application framework built with the Ruby programming language. It helps developers create robust, maintainable, and scalable applications by providing conventions and tools that simplify common development tasks.
 
@@ -18,6 +19,7 @@ articles = [
   {
     title: "Understanding MVC Architecture",
     description: "Learn how the Model-View-Controller pattern helps organize Rails applications.",
+    user_id: 1,
     body: <<~BODY
       Model-View-Controller (MVC) is an architectural pattern that separates an application into three interconnected components: models, views, and controllers.
 
@@ -33,6 +35,7 @@ articles = [
   {
     title: "Mastering Active Record",
     description: "Explore Active Record associations, validations, callbacks, and database queries.",
+    user_id: 1,
     body: <<~BODY
       Active Record is the Object-Relational Mapping (ORM) system used by Ruby on Rails to communicate with relational databases. It allows developers to interact with database records using Ruby objects instead of writing SQL for every operation.
 
@@ -50,6 +53,7 @@ articles = [
   {
     title: "RESTful APIs with Rails",
     description: "A practical introduction to building RESTful APIs using Ruby on Rails.",
+    user_id: 1,
     body: <<~BODY
       REST (Representational State Transfer) is an architectural style commonly used to design web APIs. RESTful APIs expose resources through URLs and use standard HTTP methods to perform operations on those resources.
 
@@ -67,6 +71,7 @@ articles = [
   {
     title: "Rails Authentication",
     description: "Learn how to implement secure user authentication and authorization in Rails.",
+    user_id: 1,
     body: <<~BODY
       Authentication is the process of verifying a user's identity, while authorization determines which resources and actions that user is permitted to access.
 
@@ -84,6 +89,7 @@ articles = [
   {
     title: "Working with PostgreSQL",
     description: "Discover how to integrate PostgreSQL with your Rails application.",
+    user_id: 1,
     body: <<~BODY
       PostgreSQL is a powerful open-source relational database management system widely used in modern web applications. It provides reliability, advanced querying capabilities, and support for complex data structures.
 
@@ -101,6 +107,7 @@ articles = [
   {
     title: "Background Jobs in Rails",
     description: "Understand how to process asynchronous tasks using Active Job and Sidekiq.",
+    user_id: 1,
     body: <<~BODY
       Background jobs allow Rails applications to perform time-consuming tasks outside the normal request-response cycle. Instead of making users wait for lengthy operations, an application can schedule work to happen asynchronously.
 
@@ -118,6 +125,7 @@ articles = [
   {
     title: "Testing Rails Applications",
     description: "Explore automated testing with RSpec, fixtures, factories, and integration tests.",
+    user_id: 1,
     body: <<~BODY
       Automated testing is an essential part of building reliable Ruby on Rails applications. Tests help developers identify bugs, verify expected behavior, and make changes with greater confidence.
 
@@ -135,6 +143,7 @@ articles = [
   {
     title: "Building Modern UIs with Hotwire",
     description: "Learn how Turbo and Stimulus make it possible to build interactive interfaces with minimal JavaScript.",
+    user_id: 1,
     body: <<~BODY
       Hotwire is a collection of technologies that helps Rails developers build modern, interactive web interfaces while writing significantly less custom JavaScript.
 
@@ -152,6 +161,7 @@ articles = [
   {
     title: "Deploying Rails Applications",
     description: "A step-by-step overview of deploying Rails applications to production.",
+    user_id: 1,
     body: <<~BODY
       Deploying a Ruby on Rails application involves preparing the application, configuring its production environment, setting up infrastructure, and making it accessible to users.
 
