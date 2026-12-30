@@ -1,5 +1,7 @@
+<% content_for :title, @article.title %>
+
 <h2><%= @article.title %></h2>
-<small><%= @article.description %></small>
+<small><%= @article.description %> | <a href="#"><%= User.find(@article.user_id).email %></a></small>
 <p><%= @article.body %></p>
 
 <div>
