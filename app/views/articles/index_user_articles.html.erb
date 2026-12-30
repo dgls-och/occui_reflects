@@ -1,0 +1,9 @@
+<% content_for :title, "#{current_user.email}'s articles" %>
+
+<div id="articles">
+  <% @articles.each do |article| %>
+    <article class="article" id="<%= dom_id article %>">
+      <%= render article %>
+    </article>
+  <% end %>
+</div>

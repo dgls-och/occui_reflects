@@ -1,4 +1,6 @@
 Rails.application.routes.draw do
+  get "articles/my_articles", to: "articles#index_user_articles", as: "current_user_articles"
+  
   devise_for :users
   resources :articles
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html

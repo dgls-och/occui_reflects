@@ -58,6 +58,11 @@ class ArticlesController < ApplicationController
     end
   end
 
+  # GET articles/my_articles
+  def index_user_articles
+    @articles = Article.where(user_id: current_user.id)
+  end
+
   private
     # Use callbacks to share common setup or constraints between actions.
     def set_article
