@@ -9,9 +9,8 @@
 
   <div>
     <small>
-      Author: <a href="mailto: <%= User.find_by(id: article[:user_id]).email %>">
-        <%= User.find_by(id: article[:user_id]).email %>
-      </a> | <%= article.created_at.strftime("%B %d, %Y") %>
+      Written by: <a href="#"><%= User.find_by(id: article[:user_id]).user_name %></a>
+      | <%= article.created_at.strftime("%B %d, %Y") %>
     </small>
   </div>
 
