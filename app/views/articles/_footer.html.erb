@@ -1,3 +1,8 @@
 <div class="page-footer">
-  copyright &copy; 2026 Occui_Reflects. All rights reserved.
+  <p>copyright &copy; 2026 Occui_Reflects. All rights reserved.</p>
+  <% if current_user %>
+    <p class="profile-link">
+      <%= link_to "Profile", users_profile_path %>
+    </p>
+  <% end %>
 </div>

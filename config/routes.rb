@@ -1,4 +1,8 @@
 Rails.application.routes.draw do
+  namespace :users do
+    get "profiles/show", as: "profile"
+  end
+
   devise_for :users, controllers: {
     registrations: 'users/registrations'
   }

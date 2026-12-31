@@ -3,8 +3,9 @@
 }
 
 .page-footer {
+  display: flex;
+  justify-content: space-between;
   margin-top: 20px;
-  padding: 16px;
   border-top: 1px solid #ccc;
 }
 
@@ -16,6 +17,15 @@
 
 .page-header > h1 > a {
   text-decoration: none;
+}
+
+.profile-text {
+  margin: unset;
+  margin-block-end: 1rem;
+
+  span {
+    font-weight: bold;
+  }
 }
 
 [role="alert"] {

@@ -1,0 +1,11 @@
+<%= content_for :title, "Profile" %>
+
+<p class="profile-text">
+  <span>Username:</span> <%= current_user.user_name %>
+</p>
+
+<p class="profile-text">
+  <span>Email:</span> <%= current_user.email %>
+</p>
+
+<%= button_to "Edit", edit_user_registration_path, method: :get %>
