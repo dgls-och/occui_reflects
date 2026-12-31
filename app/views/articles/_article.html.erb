@@ -9,7 +9,7 @@
 
   <div>
     <small>
-      Written by: <a href="#"><%= User.find_by(id: article[:user_id]).user_name %></a>
+      Written by: <a href="#"><%= User.find(article.user_id).user_name %></a>
       | <%= article.created_at.strftime("%B %d, %Y") %>
     </small>
   </div>
