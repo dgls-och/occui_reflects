@@ -28,12 +28,16 @@
   }
 }
 
-[role="alert"] {
-  color: red;
+.notice[role="alert"] {
+  color: hsl(0, 96%, 20%);
+  background-color: hsl(0, 30%, 48%);
+  border-color: hsl(0, 96%, 20%);
 }
 
-[role="notice"] {
-  color: green;
+.notice[role="notice"] {
+  color: hsl(120, 100%, 10%);
+  background-color: hsl(120, 45%, 38%);
+  border-color: hsl(120, 100%, 10%);
 }
 
 label {
